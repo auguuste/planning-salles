@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Planning Salles</title>
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Planning des Salles</h1>
+
+  <div id="calendar"></div>
+
+  <h2>Réserver une salle</h2>
+  <form id="bookingForm">
+    <label>Pseudo: <input type="text" id="username" required></label><br>
+    <label>Mot de passe: <input type="password" id="password" required></label><br>
+    <label>Salle:
+      <select id="roomSelect">
+        <option value="1">Salle 1</option>
+        <option value="2">Salle 2</option>
+      </select>
+    </label><br>
+    <label>Date: <input type="date" id="date" required></label><br>
+    <label>Heure début: <input type="time" id="startTime" required></label><br>
+    <label>Heure fin: <input type="time" id="endTime" required></label><br>
+    <label>
+      <input type="checkbox" id="wantedButNotGranted"> Je voulais la salle mais je ne l'ai pas eue
+    </label><br>
+    <button type="submit">Réserver</button>
+  </form>
+
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.8.0/dist/supabase.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
